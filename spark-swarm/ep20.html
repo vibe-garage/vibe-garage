@@ -1,0 +1,207 @@
+<!doctype html><html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0f17">
+<script>
+(function(){try{var k="vg-theme",t=localStorage.getItem(k);if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",document.documentElement.getAttribute("data-theme")==="light"?"#f4f7fb":"#0a0f17");})();
+</script>
+<title>Spark Swarm Episode 20: Combo · Vibe Garage</title><meta name="description" content="Free Godot 4.8 project files for Spark Swarm Episode 20, Combo. Every gem has paid the same flat ten points since Episode 9: a new Combo node under the spawner chains kills that land within three seconds of each other, and the chain raises what each gem pays — times two at five chained kills, times three at ten, and never more than that. The bug: a first version that multiplied the whole banked score on every pickup, so one twenty-point gem turned a banked hundred into two hundred twenty.">
+<link rel="canonical" href="https://vibegarage.neozonesproductions.com/spark-swarm/ep20.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Vibe Garage">
+<meta property="og:title" content="Spark Swarm Episode 20: Combo · Vibe Garage"><meta property="og:description" content="Free Godot 4.8 project files for Spark Swarm Episode 20, Combo. Every gem has paid the same flat ten points since Episode 9: a new Combo node under the spawner chains kills that land within three seconds of each other, and the chain raises what each gem pays — times two at five chained kills, times three at ten, and never more than that. The bug: a first version that multiplied the whole banked score on every pickup, so one twenty-point gem turned a banked hundred into two hundred twenty.">
+<meta property="og:url" content="https://vibegarage.neozonesproductions.com/spark-swarm/ep20.html">
+<meta property="og:image" content="https://vibegarage.neozonesproductions.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Vibe Garage">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Spark Swarm Episode 20: Combo · Vibe Garage"><meta name="twitter:description" content="Free Godot 4.8 project files for Spark Swarm Episode 20, Combo. Every gem has paid the same flat ten points since Episode 9: a new Combo node under the spawner chains kills that land within three seconds of each other, and the chain raises what each gem pays — times two at five chained kills, times three at ten, and never more than that. The bug: a first version that multiplied the whole banked score on every pickup, so one twenty-point gem turned a banked hundred into two hundred twenty."><meta name="twitter:image" content="https://vibegarage.neozonesproductions.com/assets/og.png">
+<link rel="alternate" type="application/atom+xml" title="Vibe Garage" href="https://vibegarage.neozonesproductions.com/feed.xml">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/assets/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=f3e88727c7">
+<script src="/assets/config.js?v=8308d6b9ce" defer></script><script src="/assets/data.js?v=555583636d" defer></script><script src="/assets/icons.js?v=640b2ecfb3" defer></script><script src="/assets/art.js?v=73de6f5daf" defer></script><script src="/assets/native.js?v=b530204329" defer></script><script src="/assets/app.js?v=1fa4dee2ed" defer></script><script src="/assets/guide.js?v=9476f4b7f2" defer></script>
+<style>.doc a.btn{text-decoration:none}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Spark Swarm Episode 20: Combo","description":"Free Godot 4.8 project files for Spark Swarm Episode 20, Combo. Every gem has paid the same flat ten points since Episode 9: a new Combo node under the spawner chains kills that land within three seconds of each other, and the chain raises what each gem pays — times two at five chained kills, times three at ten, and never more than that. The bug: a first version that multiplied the whole banked score on every pickup, so one twenty-point gem turned a banked hundred into two hundred twenty.","url":"https://vibegarage.neozonesproductions.com/spark-swarm/ep20.html","inLanguage":"en","isPartOf":{"@type":"CreativeWorkSeries","name":"Spark Swarm","url":"https://vibegarage.neozonesproductions.com/spark-swarm/"},"datePublished":"2026-12-08","learningResourceType":"Project files","educationalLevel":"Beginner","license":"https://opensource.org/licenses/MIT"}</script>
+</head>
+<body data-page="guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="bar"><a class="logo" href="/index.html"><span class="mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></svg></span>Vibe<b>Garage</b></a>
+<nav class="main" id="site-nav"><a href="/index.html">Home</a><a href="/projects.html">Projects</a><a href="/forum.html">Forum</a><a href="/challenges.html">Challenges</a><a href="/learn.html" class="on">Learn</a><a href="/leaderboard.html">Leaderboard</a><a href="/profile.html">Builders</a><a class="btn sm nav-cta" href="/submit.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" /> <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" /> <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /></svg> Submit</a></nav>
+<div class="bar-tools"><button type="button" class="icon-btn" id="search-open" aria-label="Search" aria-keyshortcuts="/" aria-expanded="false" aria-controls="search-modal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" /></svg></button><a class="btn ghost sm" id="account-link" href="/account.html">Sign in</a><button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme"><svg class="ico theme-to-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="M4.93 4.93l1.41 1.41" /> <path d="M17.66 17.66l1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="M6.34 17.66l-1.41 1.41" /> <path d="M19.07 4.93l-1.41 1.41" /></svg><svg class="ico theme-to-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg></button><button type="button" class="burger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></svg></button></div></div></header>
+<main id="main"><div class="wrap"><div class="page-head guide-head"><div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div><a class="kicker" href="/spark-swarm/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> Spark Swarm</a><h1>Episode 20: Combo</h1><p class="guide-meta"><em>Spark Swarm &middot; Godot 4.8 beta 1 &middot; airs Tue Dec 8, 2026</em></p><div class="tags"><span class="tag">#godot</span><span class="tag">#gdscript</span><span class="tag">#beginner</span><span class="tag">#spark-swarm</span></div></div>
+<div class="guide-layout"><nav class="panel toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#watch">Watch</a></li><li><a href="#get-the-project">Get the project</a></li><li><a href="#what-you-build">What you build</a></li><li><a href="#run-it">Run it</a></li><li><a href="#make-it-yours">Make it yours</a></li><li><a href="#how-its-made">How it's made</a></li></ul></nav>
+<article class="doc">
+<p>Every gem since Episode 9 has paid the same flat ten points — first gem of the run, fiftieth gem of the run, same stamp. Episode 20 teaches the score some momentum: one new node, Combo, under the spawner, chains kills that land within three seconds of each other, and the chain raises what each gem pays — times two at five chained kills, times three at ten, and never more than that. The bonus is exactly as big, and exactly as fragile, as its numbers say: a counted hit snaps the chain back to one, while a hit the shield pays for never touches it. <strong>Multiply the new points, never the pile.</strong></p>
+<figure class="diagram"><img src="/spark-swarm/img/ep20.webp" width="1280" height="720" alt="Episode 20 gameplay: the spark rides wave five with the multiplier readout at times three and the combo window pips counting down" loading="eager"><figcaption>A frame from the finished Episode 20 build: the chain at ten, the readout at ×3, the score at 140 — the climb, counted.</figcaption></figure>
+<h2 id="watch">Watch</h2>
+<p><a class="btn" href="https://www.youtube.com/watch?v=11X7aRi4ouA" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg> Watch Episode 20 on YouTube</a> <a class="btn ghost" href="https://www.youtube.com/playlist?list=PLSZThGGbiCo0" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h.01" /> <path d="M3 18h.01" /> <path d="M3 6h.01" /> <path d="M8 12h13" /> <path d="M8 18h13" /> <path d="M8 6h13" /></svg> Full playlist</a></p><p class="muted">&ldquo;Godot 4.8 for Beginners: Combo, Chain Kills for Triple Points&rdquo; &middot; airs Tue Dec 8, 2026</p>
+<h2 id="get-the-project">Get the project (free)</h2>
+<p>The complete Godot project as it stands at the end of Episode 20. Open it and press Play — chain five kills inside three seconds and watch the readout turn times two, then take a hit on purpose and watch the chain snap back to one.</p>
+<p><a class="btn" href="/spark-swarm/ep20.zip" download><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /> <path d="M12 15V3" /></svg> Download ep20.zip</a></p>
+<p class="muted">Code is MIT, so use it in your own games. All the game art is by Kenney — &ldquo;Platformer Pack Remastered&rdquo; (CC0); see CREDITS.md in the zip.</p>
+<h2 id="what-you-build">What you build</h2>
+<ol>
+<li>Build the piece: one new node, <code>Combo</code> (combo.gd), child of the spawner, with three exported numbers — <code>chain_window</code> 3.0, <code>kills_per_tier</code> 5, <code>max_multiplier</code> 3. It lives where the score lives, because the spawner owns the score.</li>
+<li>Feed it from the hook you already know: the spawner&rsquo;s died hook calls <code>record_kill()</code> on every zap kill, and the window restarts in the same call — a kill inside the window extends the chain, a kill after it starts a new chain at one.</li>
+<li>Show the streak on one readout: the HUD carries a multiplier readout (&times;1 / &times;2 / &times;3) driven by the Combo node&rsquo;s <code>combo_changed</code> signal — Episode 8&rsquo;s pattern, never hand-typed. The window itself can be priced on a fourth Cooldown instance, started with the Combo node&rsquo;s own 3.0 seconds: ten pips at three-tenths of a second each, five lit at one and a half seconds left.</li>
+<li>Meet the bug (so you recognise it forever): the first version multiplied the whole banked score on every gem — a banked hundred became two hundred twenty on a single twenty-point gem, then four hundred sixty on the next. The fix is one line of scope: multiply the gem&rsquo;s own points before they join the pile, and the score lands on a hundred forty. Exactly.</li>
+</ol>
+<h3>The combo (combo.gd)</h3>
+<div class="code-wrap"><pre class="code" data-lang="gdscript"><code>extends Node
+## Combo — Spark Swarm Episode 20 (&quot;Combo&quot;).
+##
+## Chained zaps, counted honestly. Ep9 gave the game a score
+## (one collected gem = 10 points) but every gem paid the same,
+## whether it was the first kill of a wave or the twelfth. The
+## combo pays for momentum — kills that arrive close together:
+##
+##   chain window   3.0 s   a kill starts (or restarts) this
+##                          window; a kill inside it extends
+##                          the chain, a kill after it starts
+##                          a new chain at one
+##   tier width     5 kills every five chained kills raise
+##                          the multiplier by one
+##   multiplier cap x3      chain 0-4 pays x1, 5-9 pays x2,
+##                          10 and up pays x3 — never more
+##   gem at x3      30 pts  10 base (Ep9) x 3, counted alive
+##
+## Scene setup (built in the episode):
+##   WaveSpawner (Node2D, wave_spawner.gd, in the &quot;spawner&quot; group)
+##   └── Combo (Node, this script, in the &quot;combo&quot; group)
+## The spawner owns the score (Ep9), so the combo lives under
+## it: the spawner calls record_kill() from the same died hook
+## that runs the drop roll, and reads multiplier() in the gem
+## collection, so the points a gem pays are
+## gem_value x multiplier — the NEW points are multiplied,
+## never the score already banked. The spark calls
+## break_chain() when a counted hit lands (see spark.gd): a
+## chain is momentum, and taking a hit ends it. A hit the dash,
+## the mercy window or the shield absorbs never reaches that
+## call, so blocked hits do not break a chain.
+##
+## THE HUD: one multiplier readout, signal-driven exactly as
+## Ep8 taught — combo_changed fires with the chain and the
+## multiplier whenever either moves, and the HUD obeys. The
+## window can also be shown on Ep17&#x27;s Cooldown display: an
+## instance started with this node&#x27;s own chain_window (3.0 s),
+## so its ten pips are worth 0.3 s each. This node owns the
+## chain; that node owns the display; neither copies the
+## other&#x27;s number.
+##
+## THE BUG this episode hunts: the first version multiplied
+## the WHOLE score on every gem — score = (score + 10) x
+## multiplier — so points banked long before the combo existed
+## were paid again at the new rate, every pickup (see
+## code/test/bug_v1_combo.gd). Rule: MULTIPLY THE NEW POINTS,
+## NEVER THE PILE. The fix multiplies only the gem&#x27;s own
+## points before they join the pile.
+##
+## Honest limits, stated in the episode: the multiplier pays
+## on gems, not on kills — a chained kill that drops no gem
+## (the drop chance is still 0.25, Ep9) raises the chain but
+## pays nothing by itself. The cap is real: kill thirty in a
+## row still pays x3. And the window counts game time between
+## KILLS, not between zaps — a zap that misses its crab (out
+## of range, Ep3) neither extends nor breaks the chain.
+
+signal combo_changed(chain: int, multiplier: int)
+## Fired exactly once when a chain ends (window out, or a
+## counted hit), with the chain that was lost.
+signal combo_broken(chain_lost: int)
+
+## Seconds between kills for the chain to stay alive.
+@export var chain_window: float = 3.0
+## Chained kills per multiplier tier.
+@export var kills_per_tier: int = 5
+## The highest multiplier the chain can ever pay.
+@export var max_multiplier: int = 3
+
+var _chain: int = 0
+var _window_left: float = 0.0
+
+
+func _process(delta: float) -&gt; void:
+	if _window_left &gt; 0.0:
+		_window_left = maxf(_window_left - delta, 0.0)
+		if _window_left &lt;= 0.0 and _chain &gt; 0:
+			_end_chain()
+
+
+## One zap kill landed (the spawner&#x27;s died hook calls this).
+## The chain grows by one and the window restarts in the
+## same call, so a chain can never be extended by a kill
+## that arrived after its window closed — _process ends
+## the chain the frame the window runs out.
+func record_kill() -&gt; void:
+	_chain += 1
+	_window_left = chain_window
+	combo_changed.emit(_chain, multiplier())
+
+
+## A counted hit landed on the spark. The chain ends now,
+## whatever was left of its window.
+func break_chain() -&gt; void:
+	if _chain &gt; 0:
+		_end_chain()
+
+
+func _end_chain() -&gt; void:
+	var lost := _chain
+	_chain = 0
+	_window_left = 0.0
+	combo_broken.emit(lost)
+	combo_changed.emit(_chain, multiplier())
+
+
+## Kills in the current chain.
+func chain() -&gt; int:
+	return _chain
+
+
+## Seconds left in the chain window (0.0 when no chain).
+func window_left() -&gt; float:
+	return _window_left
+
+
+## The multiplier the current chain pays.
+func multiplier() -&gt; int:
+	return multiplier_for(_chain, kills_per_tier, max_multiplier)
+
+
+## The multiplier a chain of this length pays, pure so a
+## test (or a viewer) can check it: one plus one per full
+## tier, capped. Chain 4 -&gt; x1, chain 5 -&gt; x2, chain 10
+## -&gt; x3, chain 25 -&gt; still x3.
+static func multiplier_for(chain_count: int, per_tier: int, cap: int) -&gt; int:
+	return mini(1 + chain_count / per_tier, cap)
+
+
+## Points one pickup pays at a given chain: the pickup&#x27;s
+## own base points times the multiplier — and nothing else
+## is multiplied. A 10-point gem pays 10, 20 or 30.
+static func points_for(base_points: int, chain_count: int, per_tier: int, cap: int) -&gt; int:
+	return base_points * multiplier_for(chain_count, per_tier, cap)</code></pre></div>
+<h2 id="run-it">Run it</h2>
+<ol>
+<li>Install <a href="https://godotengine.org/download/archive/4.8-beta1/" target="_blank" rel="noopener noreferrer">Godot 4.8 beta 1</a> (the standard build).</li>
+<li>Unzip <code>ep20.zip</code>.</li>
+<li>In Godot&rsquo;s Project Manager, click <strong>Import</strong> and pick <code>project.godot</code> inside the <code>spark-swarm-ep20</code> folder.</li>
+<li>Press <strong>Play</strong> (F5). Move with WASD, the arrow keys or a gamepad; zap with Space; dash with Shift. Chain five kills and watch a gem pay twenty; chain ten and it pays thirty. Then let a crab through — ten health gone, chain snapped — and notice the shield-blocked hit next to it leaves the streak alone. Then run the experiment: narrow <code>kills_per_tier</code> to four in the combo node only. The readout turns at kills four and eight, because it was never the combo&rsquo;s numbers to begin with.</li>
+</ol>
+<blockquote class="callout"><p><strong>Three honest limits:</strong> the multiplier pays on gems, not on kills — a chained kill that drops nothing raises the chain and pays zero. The cap is real: thirty chained kills still pay times three. And a counted hit breaks the chain — health moves, chain resets — but a blocked hit does not, because the shield paid for it and the streak never felt it. The run underneath is unchanged: ten waves, 130 crabs, one boss, and damage never moves — one zap, one hit.</p></blockquote>
+<h2 id="make-it-yours">Make it yours</h2>
+<p>Run the episode&rsquo;s experiment yourself: change the tier width to four kills in the combo node only and watch the readout keep up on its own — at times three from kill eight, does the cap arrive too early to feel earned, or is four the width it always wanted? Then try a window of two seconds and feel how the chain stops forgiving the walk between crabs.</p>
+<p>Then show us. Share a clip or a screenshot of your best chain — and tell us: do you guard the chain, or spend the wave chasing gems?</p>
+<p><!-- POST-YOUR-VERSION: Discussion not created yet. When it exists, set data-discussion to its number and href to /thread.html?id=gh-NUMBER --><a class="btn" id="post-your-version" data-discussion="" href="https://github.com/vibe-garage/vibe-garage/discussions/categories/show-and-tell" target="_blank" rel="noopener noreferrer">Post your version</a></p>
+<h2 id="how-its-made">How it&rsquo;s made</h2>
+<p><strong>How this series is made:</strong> Lexi Volt&rsquo;s narration voice is AI-generated, and the scripts, the music and the project code were written with AI tools. Every project is then built, run and tested in the real Godot 4.8 beta 1 editor, and the files here match the code shown in the video. The game art is by Kenney — &ldquo;Platformer Pack Remastered&rdquo; (kenney.nl), released CC0.</p>
+<p class="doc-back"><a class="btn ghost sm" href="/spark-swarm/ep19.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> Episode 19</a> <span class="tag">Season 2 · Episode 20</span></p>
+</article></div><p class="doc doc-back"><a class="btn ghost sm" href="/spark-swarm/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> All Spark Swarm episodes</a></p><p class="sr-only" aria-live="polite" id="copy-status"></p></div></main>
+
+<footer><div class="wrap"><div class="loop"><div><h2>Stay in the loop</h2><p>Forum threads land in the Atom feed. You can also follow them in Discussions.</p></div><div class="loop-links"><a class="btn ghost sm" href="/feed.xml">Atom feed</a><a class="btn ghost sm" href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">Discussions</a></div></div><div class="cols">
+<div><a class="logo" href="/index.html"><span class="mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></svg></span>Vibe<b>Garage</b></a><p style="max-width:340px">A cozy late-night hangout for people who build with AI. Half-finished is welcome here.</p></div>
+<div><h4>Explore</h4><a href="/projects.html">Projects</a><a href="/forum.html">Forum</a><a href="/challenges.html">Challenges</a><a href="/learn.html">Learn</a><a href="/leaderboard.html">Leaderboard</a><a href="/profile.html">Builders</a></div>
+<div><h4>Share</h4><a href="/submit.html">Submit a project</a><a href="/forum.html">Start a thread</a><a href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a></div>
+<div><h4>Community</h4><a href="/guidelines.html">Community guidelines</a><a href="/guidelines.html#report">Report something</a><a href="/guidelines.html#mods">Moderation</a></div></div>
+<div class="fine"><span>© 2026 Vibe Garage · forum runs on <a href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a></span><span>Icons: <a href="https://lucide.dev" target="_blank" rel="noopener noreferrer">Lucide</a> (ISC) · Fonts: Google Fonts (OFL) · Cover art generated in-browser</span></div></div></footer>
+<script>(function(){try{if(navigator.webdriver)return;fetch("/api/hit",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({p:location.pathname,s:location.search,r:document.referrer})}).catch(function(){})}catch(e){}})()</script></body></html>

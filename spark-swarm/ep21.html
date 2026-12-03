@@ -1,0 +1,204 @@
+<!doctype html><html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0f17">
+<script>
+(function(){try{var k="vg-theme",t=localStorage.getItem(k);if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",document.documentElement.getAttribute("data-theme")==="light"?"#f4f7fb":"#0a0f17");})();
+</script>
+<title>Spark Swarm Episode 21: Spend Your Gems · Vibe Garage</title><meta name="description" content="Free Godot 4.8 project files for Spark Swarm Episode 21, Spend Your Gems. Every gem has only ever raised a counter since Episode 9: a new Shop node under the spawner keeps a wallet — one spendable gem per collection — and between waves it sells Patch Up for three gems and an instant Shield Charge for four, with walking away always on the menu. The bug: a first version that checked the real price, then deducted a flat one gem, so a seven-gem wallet still held five after paying seven in prices.">
+<link rel="canonical" href="https://vibegarage.neozonesproductions.com/spark-swarm/ep21.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Vibe Garage">
+<meta property="og:title" content="Spark Swarm Episode 21: Spend Your Gems · Vibe Garage"><meta property="og:description" content="Free Godot 4.8 project files for Spark Swarm Episode 21, Spend Your Gems. Every gem has only ever raised a counter since Episode 9: a new Shop node under the spawner keeps a wallet — one spendable gem per collection — and between waves it sells Patch Up for three gems and an instant Shield Charge for four, with walking away always on the menu. The bug: a first version that checked the real price, then deducted a flat one gem, so a seven-gem wallet still held five after paying seven in prices.">
+<meta property="og:url" content="https://vibegarage.neozonesproductions.com/spark-swarm/ep21.html">
+<meta property="og:image" content="https://vibegarage.neozonesproductions.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Vibe Garage">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Spark Swarm Episode 21: Spend Your Gems · Vibe Garage"><meta name="twitter:description" content="Free Godot 4.8 project files for Spark Swarm Episode 21, Spend Your Gems. Every gem has only ever raised a counter since Episode 9: a new Shop node under the spawner keeps a wallet — one spendable gem per collection — and between waves it sells Patch Up for three gems and an instant Shield Charge for four, with walking away always on the menu. The bug: a first version that checked the real price, then deducted a flat one gem, so a seven-gem wallet still held five after paying seven in prices."><meta name="twitter:image" content="https://vibegarage.neozonesproductions.com/assets/og.png">
+<link rel="alternate" type="application/atom+xml" title="Vibe Garage" href="https://vibegarage.neozonesproductions.com/feed.xml">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/assets/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=f3e88727c7">
+<script src="/assets/config.js?v=8308d6b9ce" defer></script><script src="/assets/data.js?v=555583636d" defer></script><script src="/assets/icons.js?v=640b2ecfb3" defer></script><script src="/assets/art.js?v=73de6f5daf" defer></script><script src="/assets/native.js?v=b530204329" defer></script><script src="/assets/app.js?v=1fa4dee2ed" defer></script><script src="/assets/guide.js?v=9476f4b7f2" defer></script>
+<style>.doc a.btn{text-decoration:none}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Spark Swarm Episode 21: Spend Your Gems","description":"Free Godot 4.8 project files for Spark Swarm Episode 21, Spend Your Gems. Every gem has only ever raised a counter since Episode 9: a new Shop node under the spawner keeps a wallet — one spendable gem per collection — and between waves it sells Patch Up for three gems and an instant Shield Charge for four, with walking away always on the menu. The bug: a first version that checked the real price, then deducted a flat one gem, so a seven-gem wallet still held five after paying seven in prices.","url":"https://vibegarage.neozonesproductions.com/spark-swarm/ep21.html","inLanguage":"en","isPartOf":{"@type":"CreativeWorkSeries","name":"Spark Swarm","url":"https://vibegarage.neozonesproductions.com/spark-swarm/"},"datePublished":"2026-12-09","learningResourceType":"Project files","educationalLevel":"Beginner","license":"https://opensource.org/licenses/MIT"}</script>
+</head>
+<body data-page="guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="bar"><a class="logo" href="/index.html"><span class="mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></svg></span>Vibe<b>Garage</b></a>
+<nav class="main" id="site-nav"><a href="/index.html">Home</a><a href="/projects.html">Projects</a><a href="/forum.html">Forum</a><a href="/challenges.html">Challenges</a><a href="/learn.html" class="on">Learn</a><a href="/leaderboard.html">Leaderboard</a><a href="/profile.html">Builders</a><a class="btn sm nav-cta" href="/submit.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" /> <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" /> <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /></svg> Submit</a></nav>
+<div class="bar-tools"><button type="button" class="icon-btn" id="search-open" aria-label="Search" aria-keyshortcuts="/" aria-expanded="false" aria-controls="search-modal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" /></svg></button><a class="btn ghost sm" id="account-link" href="/account.html">Sign in</a><button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme"><svg class="ico theme-to-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="M4.93 4.93l1.41 1.41" /> <path d="M17.66 17.66l1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="M6.34 17.66l-1.41 1.41" /> <path d="M19.07 4.93l-1.41 1.41" /></svg><svg class="ico theme-to-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg></button><button type="button" class="burger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></svg></button></div></div></header>
+<main id="main"><div class="wrap"><div class="page-head guide-head"><div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div><a class="kicker" href="/spark-swarm/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> Spark Swarm</a><h1>Episode 21: Spend Your Gems</h1><p class="guide-meta"><em>Spark Swarm &middot; Godot 4.8 beta 1 &middot; airs Wed Dec 9, 2026</em></p><div class="tags"><span class="tag">#godot</span><span class="tag">#gdscript</span><span class="tag">#beginner</span><span class="tag">#spark-swarm</span></div></div>
+<div class="guide-layout"><nav class="panel toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#watch">Watch</a></li><li><a href="#get-the-project">Get the project</a></li><li><a href="#what-you-build">What you build</a></li><li><a href="#run-it">Run it</a></li><li><a href="#make-it-yours">Make it yours</a></li><li><a href="#how-its-made">How it's made</a></li></ul></nav>
+<article class="doc">
+<p>Every gem since Episode 9 has only ever raised a counter — score up, experience up, and a pile with no door. Episode 21 gives the pile a door: one new node, Shop, under the spawner, keeps a wallet — one spendable gem per collection — and between waves it sells two things, Patch Up for three gems and an instant Shield Charge for four, with walking away always on the menu. Spending touches the wallet only: score and experience never go down, because they are records of what happened and the wallet is the pile you can spend. <strong>Charge the price on the card.</strong></p>
+<figure class="diagram"><img src="/spark-swarm/img/ep21.webp" width="1280" height="720" alt="Episode 21 gameplay: the between-waves shop open over the arena, wallet at seven gems, Patch Up priced at three and Shield Charge at four" loading="eager"><figcaption>A frame from the finished Episode 21 build: the shop open on the wave-five clear, wallet at seven — Patch Up at three gems, Shield Charge at four, the whole spend counted before a tap.</figcaption></figure>
+<h2 id="watch">Watch</h2>
+<p><a class="btn" href="https://www.youtube.com/watch?v=MrTGmVIfqCc" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg> Watch Episode 21 on YouTube</a> <a class="btn ghost" href="https://www.youtube.com/playlist?list=PLSZThGGbiCo0" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h.01" /> <path d="M3 18h.01" /> <path d="M3 6h.01" /> <path d="M8 12h13" /> <path d="M8 18h13" /> <path d="M8 6h13" /></svg> Full playlist</a></p><p class="muted">&ldquo;Godot 4.8 for Beginners: Spend Your Gems, Shop Between Waves&rdquo; &middot; airs Wed Dec 9, 2026</p>
+<h2 id="get-the-project">Get the project (free)</h2>
+<p>The complete Godot project as it stands at the end of Episode 21. Open it and press Play — collect seven gems, let a wave clear, and watch the shop open: buy Patch Up and Shield Charge and count the wallet down to exactly zero, then skip the shop three waves running and watch the wallet wait, untouched.</p>
+<p><a class="btn" href="/spark-swarm/ep21.zip" download><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /> <path d="M12 15V3" /></svg> Download ep21.zip</a></p>
+<p class="muted">Code is MIT, so use it in your own games. All the game art is by Kenney — &ldquo;Platformer Pack Remastered&rdquo; (CC0); see CREDITS.md in the zip.</p>
+<h2 id="what-you-build">What you build</h2>
+<ol>
+<li>Build the piece: one new node, <code>Shop</code> (shop.gd), child of the spawner, with one catalogue holding both offers — Patch Up, three gems for twenty health, and Shield Charge, four gems for the shield back now instead of after its five-second recharge. Leave costs nothing and is a real third option. It lives where the waves and the collections live, because the spawner owns both.</li>
+<li>Feed it from the hooks you already know: the spawner&rsquo;s gem collection calls <code>add_gems(1)</code> alongside the score and the experience, and the shop opens on <code>wave_cleared</code> inside Episode 5&rsquo;s four-second break — opening the shop pauses the break timer, and tapping Leave or buying resumes it, so no wave ever starts behind the panel.</li>
+<li>Show the pile on one readout: the HUD carries a wallet count beside the score, driven by the Shop node&rsquo;s <code>wallet_changed</code> signal — Episode 8&rsquo;s pattern, never hand-typed. Prices grey out when you can&rsquo;t afford them, and afford just means the wallet holds the price or more: three in the wallet pays a price of three, two doesn&rsquo;t, no credit, no IOUs.</li>
+<li>Meet the bug (so you recognise it forever): the first version checked the real price, then deducted a flat one gem — from a wallet of seven, Patch Up and Shield Charge left five instead of zero, and the leftover bought a second shield nobody earned. The fix is one line of scope: the buy reads the catalogue once and deducts exactly what it checked, and the retest lands on zero. Exactly.</li>
+</ol>
+<h3>The shop (shop.gd)</h3>
+<div class="code-wrap"><pre class="code" data-lang="gdscript"><code>extends Node
+## Shop — Spark Swarm Episode 21 (&quot;Spend Your Gems&quot;).
+##
+## Gems become currency. Since Ep9 a collected gem has paid
+## score (10 points, times the Ep20 combo multiplier) and
+## since Ep10 it has paid 1 XP. It was never spendable: the
+## count only went up. This node adds the missing half — a
+## wallet the player can spend between waves:
+##
+##   wallet        1 per collected gem (the spawner calls
+##                 add_gems(1) in the same collection that
+##                 pays the score and the XP)
+##   Patch Up      3 gems -&gt; +20 HP (the Ep10 heal amount,
+##                 capped at the 100 HP maximum, Ep6)
+##   Shield Charge 4 gems -&gt; the Ep19 shield back now,
+##                 skipping its 5.0 s recharge
+##   Leave         0 gems -&gt; keep the wallet for a later wave
+##
+## Spending touches the wallet ONLY. Score, XP and level are
+## never deducted: they are records of what happened, the
+## wallet is the pile you can spend. One gem, three ledgers,
+## and only one of them goes down.
+##
+## Scene setup (built in the episode):
+##   WaveSpawner (Node2D, wave_spawner.gd, in the &quot;spawner&quot; group)
+##   └── Shop (Node, this script, in the &quot;shop&quot; group)
+## The shop lives under the spawner for the same reason the
+## combo does (Ep20): the spawner runs the waves and the gem
+## collection, so it can open the shop on wave_cleared and
+## feed the wallet on collection. The panel itself is HUD —
+## it listens to wallet_changed and obeys, Ep8&#x27;s pattern.
+##
+## WHEN IT OPENS: on wave_cleared, during Ep5&#x27;s 4.0 s break.
+## Four seconds is not long enough to read two prices, so
+## opening the shop pauses the break timer and tapping Leave
+## (or buying) resumes it. The wave never starts behind the
+## panel — that was Ep15&#x27;s start-gate bug, and this episode
+## does not repeat it as a shop bug.
+##
+## THE BUG this episode hunts: the first version checked the
+## real price, then deducted a flat one gem:
+##     if wallet &gt;= price: wallet -= 1
+## Every tap cost one, whatever the card said. From a wallet
+## of 7, Patch Up and Shield Charge left 5 instead of 0 —
+## and a third purchase the player had not earned sailed
+## through (see code/test/bug_v1_shop.gd). Rule: CHARGE THE
+## PRICE ON THE CARD. The fix deducts the catalogue price,
+## in the same call that checked it.
+##
+## Honest limits, stated in the episode: the shop sells two
+## things, not twenty — a heal and a shield charge. Patch Up
+## at full health is refused, not sold: 3 gems for zero hit
+## points is a scam, and the shop says so. Healing caps at
+## 100, so Patch Up at 90 HP buys 10 HP for 3 gems — the
+## cap is shown before the tap, and saving is a real choice:
+## an unspent gem is never lost between waves.
+
+signal wallet_changed(new_wallet: int)
+## Fired once per successful purchase, with the item bought.
+signal purchase_made(item_id: String, price_paid: int)
+## Fired when a purchase is refused, with the reason key:
+## &quot;cant_afford&quot; or &quot;already_full&quot;.
+signal purchase_refused(item_id: String, reason: String)
+
+## The catalogue: the one place prices and effects live.
+const CATALOGUE: Dictionary = {
+	&quot;patch&quot;: {&quot;price&quot;: 3, &quot;heal&quot;: 20},
+	&quot;shield&quot;: {&quot;price&quot;: 4, &quot;charges&quot;: 1},
+}
+
+var _wallet: int = 0
+
+
+## One collected gem adds one spendable gem. Called by the
+## spawner in the collection, alongside the score and XP.
+func add_gems(count: int) -&gt; void:
+	if count &lt;= 0:
+		return
+	_wallet += count
+	wallet_changed.emit(_wallet)
+
+
+## Spendable gems right now.
+func wallet() -&gt; int:
+	return _wallet
+
+
+## The price on the card, read from the catalogue — the
+## same value buy() deducts. Unknown items have no price.
+static func price_for(item_id: String) -&gt; int:
+	if not CATALOGUE.has(item_id):
+		return -1
+	return int(CATALOGUE[item_id][&quot;price&quot;])
+
+
+## Hit points a Patch Up restores before the 100 cap.
+static func heal_for(item_id: String) -&gt; int:
+	if not CATALOGUE.has(item_id):
+		return 0
+	return int(CATALOGUE[item_id].get(&quot;heal&quot;, 0))
+
+
+## Can this wallet pay this price? Pure, so a test (or the
+## panel&#x27;s grey-out) can check it without spending.
+static func can_afford(wallet_count: int, price: int) -&gt; bool:
+	return price &gt;= 0 and wallet_count &gt;= price
+
+
+## Health after a heal of this size, capped at the Ep6
+## maximum: 80 + 20 = 100, and 90 + 20 is still 100.
+static func healed_health(current: int, heal: int, maximum: int = 100) -&gt; int:
+	return mini(current + heal, maximum)
+
+
+## Buy one item. Checks the price, checks the one refusal
+## the heal carries (full health), then deducts THE PRICE
+## — not one, not zero — and reports the purchase. A
+## refused buy deducts nothing. Returns true on a sale.
+## current_health is only read for the Patch Up refusal.
+func buy(item_id: String, current_health: int = 0) -&gt; bool:
+	var price := price_for(item_id)
+	if not can_afford(_wallet, price):
+		purchase_refused.emit(item_id, &quot;cant_afford&quot;)
+		return false
+	if item_id == &quot;patch&quot; and current_health &gt;= 100:
+		purchase_refused.emit(item_id, &quot;already_full&quot;)
+		return false
+	_wallet -= price
+	wallet_changed.emit(_wallet)
+	purchase_made.emit(item_id, price)
+	return true</code></pre></div>
+<h2 id="run-it">Run it</h2>
+<ol>
+<li>Install <a href="https://godotengine.org/download/archive/4.8-beta1/" target="_blank" rel="noopener noreferrer">Godot 4.8 beta 1</a> (the standard build).</li>
+<li>Unzip <code>ep21.zip</code>.</li>
+<li>In Godot&rsquo;s Project Manager, click <strong>Import</strong> and pick <code>project.godot</code> inside the <code>spark-swarm-ep21</code> folder.</li>
+<li>Press <strong>Play</strong> (F5). Move with WASD, the arrow keys or a gamepad; zap with Space; dash with Shift. Between waves the shop opens — Patch Up costs three gems, Shield Charge costs four, Leave costs nothing. Then run the experiment: change Patch Up&rsquo;s price to two gems in the catalogue only. An average wave five earns three gems, so the heal now leaves one gem change — and the card on screen and the charge in code still agree, because both read the same line.</li>
+</ol>
+<blockquote class="callout"><p><strong>Three honest limits:</strong> Patch Up at full health isn&rsquo;t sold at all — three gems for zero healing is a scam, and the shop refuses the tap with the wallet unmoved. Healing caps at a hundred, so Patch Up at ninety buys ten hit points for three gems, and the cap is shown on the card before you tap. And the shop sells two things, not twenty — a heal and a shield charge — while an unspent gem is never lost: skip the shop three waves running and the wallet just waits. The run underneath is unchanged: ten waves, 130 crabs, one boss, and damage never moves — one zap, one hit.</p></blockquote>
+<h2 id="make-it-yours">Make it yours</h2>
+<p>Run the episode&rsquo;s experiment yourself: change Patch Up&rsquo;s price to two gems in the catalogue only and watch an average wave&rsquo;s three gems cover the heal with one to spare — does the cheaper heal make saving pointless, or does the leftover gem change how you play? Then try pricing Shield Charge at three and feel how the two offers stop being a sequence and start being a choice.</p>
+<p>Then show us. Share a clip or a screenshot of your best spend — and tell us: do you spend between every wave, or save for the wave that scares you?</p>
+<p><!-- POST-YOUR-VERSION: Discussion not created yet. When it exists, set data-discussion to its number and href to /thread.html?id=gh-NUMBER --><a class="btn" id="post-your-version" data-discussion="" href="https://github.com/vibe-garage/vibe-garage/discussions/categories/show-and-tell" target="_blank" rel="noopener noreferrer">Post your version</a></p>
+<h2 id="how-its-made">How it&rsquo;s made</h2>
+<p><strong>How this series is made:</strong> Lexi Volt&rsquo;s narration voice is AI-generated, and the scripts, the music and the project code were written with AI tools. Every project is then built, run and tested in the real Godot 4.8 beta 1 editor, and the files here match the code shown in the video. The game art is by Kenney — &ldquo;Platformer Pack Remastered&rdquo; (kenney.nl), released CC0.</p>
+<p class="doc-back"><a class="btn ghost sm" href="/spark-swarm/ep20.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> Episode 20</a> <span class="tag">Season 2 · Episode 21</span></p>
+</article></div><p class="doc doc-back"><a class="btn ghost sm" href="/spark-swarm/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> All Spark Swarm episodes</a></p><p class="sr-only" aria-live="polite" id="copy-status"></p></div></main>
+
+<footer><div class="wrap"><div class="loop"><div><h2>Stay in the loop</h2><p>Forum threads land in the Atom feed. You can also follow them in Discussions.</p></div><div class="loop-links"><a class="btn ghost sm" href="/feed.xml">Atom feed</a><a class="btn ghost sm" href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">Discussions</a></div></div><div class="cols">
+<div><a class="logo" href="/index.html"><span class="mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></svg></span>Vibe<b>Garage</b></a><p style="max-width:340px">A cozy late-night hangout for people who build with AI. Half-finished is welcome here.</p></div>
+<div><h4>Explore</h4><a href="/projects.html">Projects</a><a href="/forum.html">Forum</a><a href="/challenges.html">Challenges</a><a href="/learn.html">Learn</a><a href="/leaderboard.html">Leaderboard</a><a href="/profile.html">Builders</a></div>
+<div><h4>Share</h4><a href="/submit.html">Submit a project</a><a href="/forum.html">Start a thread</a><a href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a></div>
+<div><h4>Community</h4><a href="/guidelines.html">Community guidelines</a><a href="/guidelines.html#report">Report something</a><a href="/guidelines.html#mods">Moderation</a></div></div>
+<div class="fine"><span>© 2026 Vibe Garage · forum runs on <a href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a></span><span>Icons: <a href="https://lucide.dev" target="_blank" rel="noopener noreferrer">Lucide</a> (ISC) · Fonts: Google Fonts (OFL) · Cover art generated in-browser</span></div></div></footer>
+<script>(function(){try{if(navigator.webdriver)return;fetch("/api/hit",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({p:location.pathname,s:location.search,r:document.referrer})}).catch(function(){})}catch(e){}})()</script></body></html>

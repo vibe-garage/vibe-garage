@@ -1,0 +1,240 @@
+<!doctype html><html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0f17">
+<script>
+(function(){try{var k="vg-theme",t=localStorage.getItem(k);if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",document.documentElement.getAttribute("data-theme")==="light"?"#f4f7fb":"#0a0f17");})();
+</script>
+<title>Spark Swarm Episode 18: Dash · Vibe Garage</title><meta name="description" content="Free Godot 4.8 project files for Spark Swarm Episode 18, Dash. One button press buys a third of a second at triple speed — and, built the careful way, exactly that long of invincibility: a new Dash node whose protection is the dash state itself, never a second timer. The bug: a first version that set its ghost clock from the two-second cooldown and stayed untouchable ten times too long.">
+<link rel="canonical" href="https://vibegarage.neozonesproductions.com/spark-swarm/ep18.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Vibe Garage">
+<meta property="og:title" content="Spark Swarm Episode 18: Dash · Vibe Garage"><meta property="og:description" content="Free Godot 4.8 project files for Spark Swarm Episode 18, Dash. One button press buys a third of a second at triple speed — and, built the careful way, exactly that long of invincibility: a new Dash node whose protection is the dash state itself, never a second timer. The bug: a first version that set its ghost clock from the two-second cooldown and stayed untouchable ten times too long.">
+<meta property="og:url" content="https://vibegarage.neozonesproductions.com/spark-swarm/ep18.html">
+<meta property="og:image" content="https://vibegarage.neozonesproductions.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Vibe Garage">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Spark Swarm Episode 18: Dash · Vibe Garage"><meta name="twitter:description" content="Free Godot 4.8 project files for Spark Swarm Episode 18, Dash. One button press buys a third of a second at triple speed — and, built the careful way, exactly that long of invincibility: a new Dash node whose protection is the dash state itself, never a second timer. The bug: a first version that set its ghost clock from the two-second cooldown and stayed untouchable ten times too long."><meta name="twitter:image" content="https://vibegarage.neozonesproductions.com/assets/og.png">
+<link rel="alternate" type="application/atom+xml" title="Vibe Garage" href="https://vibegarage.neozonesproductions.com/feed.xml">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/assets/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=f3e88727c7">
+<script src="/assets/config.js?v=8308d6b9ce" defer></script><script src="/assets/data.js?v=555583636d" defer></script><script src="/assets/icons.js?v=640b2ecfb3" defer></script><script src="/assets/art.js?v=73de6f5daf" defer></script><script src="/assets/native.js?v=b530204329" defer></script><script src="/assets/app.js?v=1fa4dee2ed" defer></script><script src="/assets/guide.js?v=9476f4b7f2" defer></script>
+<style>.doc a.btn{text-decoration:none}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Spark Swarm Episode 18: Dash","description":"Free Godot 4.8 project files for Spark Swarm Episode 18, Dash. One button press buys a third of a second at triple speed — and, built the careful way, exactly that long of invincibility: a new Dash node whose protection is the dash state itself, never a second timer. The bug: a first version that set its ghost clock from the two-second cooldown and stayed untouchable ten times too long.","url":"https://vibegarage.neozonesproductions.com/spark-swarm/ep18.html","inLanguage":"en","isPartOf":{"@type":"CreativeWorkSeries","name":"Spark Swarm","url":"https://vibegarage.neozonesproductions.com/spark-swarm/"},"datePublished":"2026-12-06","learningResourceType":"Project files","educationalLevel":"Beginner","license":"https://opensource.org/licenses/MIT"}</script>
+</head>
+<body data-page="guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="bar"><a class="logo" href="/index.html"><span class="mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></svg></span>Vibe<b>Garage</b></a>
+<nav class="main" id="site-nav"><a href="/index.html">Home</a><a href="/projects.html">Projects</a><a href="/forum.html">Forum</a><a href="/challenges.html">Challenges</a><a href="/learn.html" class="on">Learn</a><a href="/leaderboard.html">Leaderboard</a><a href="/profile.html">Builders</a><a class="btn sm nav-cta" href="/submit.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" /> <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" /> <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /></svg> Submit</a></nav>
+<div class="bar-tools"><button type="button" class="icon-btn" id="search-open" aria-label="Search" aria-keyshortcuts="/" aria-expanded="false" aria-controls="search-modal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" /></svg></button><a class="btn ghost sm" id="account-link" href="/account.html">Sign in</a><button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme"><svg class="ico theme-to-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="M4.93 4.93l1.41 1.41" /> <path d="M17.66 17.66l1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="M6.34 17.66l-1.41 1.41" /> <path d="M19.07 4.93l-1.41 1.41" /></svg><svg class="ico theme-to-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg></button><button type="button" class="burger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></svg></button></div></div></header>
+<main id="main"><div class="wrap"><div class="page-head guide-head"><div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div><a class="kicker" href="/spark-swarm/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> Spark Swarm</a><h1>Episode 18: Dash</h1><p class="guide-meta"><em>Spark Swarm &middot; Godot 4.8 beta 1 &middot; airs Sun Dec 6, 2026</em></p><div class="tags"><span class="tag">#godot</span><span class="tag">#gdscript</span><span class="tag">#beginner</span><span class="tag">#spark-swarm</span></div></div>
+<div class="guide-layout"><nav class="panel toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#watch">Watch</a></li><li><a href="#get-the-project">Get the project</a></li><li><a href="#what-you-build">What you build</a></li><li><a href="#run-it">Run it</a></li><li><a href="#make-it-yours">Make it yours</a></li><li><a href="#how-its-made">How it's made</a></li></ul></nav>
+<article class="doc">
+<p>The spark has one speed, and a closing corner does not care. Episode 18 gives it a second one: a dash. One press locks a direction, triples the speed to 900 for two-tenths of a second — 180 pixels, clear of the fold — and while the dash runs, the spark cannot be touched. The protection is not a timer. A new node, Dash, holds the state, and the spark&rsquo;s damage code asks the dash itself: <em>are you dashing?</em> The first version gave the ghost its own clock, set from the two-second cooldown by mistake, and stayed invincible ten times too long. <strong>One timer, one job.</strong></p>
+<figure class="diagram"><img src="/spark-swarm/img/ep18.webp" width="1280" height="720" alt="Episode 18 gameplay: the dash crossing — the spark streaks 180 pixels through the crab line while its dash cooldown counts down in amber pips" loading="eager"><figcaption>A frame from the finished Episode 18 build: the crossing, measured at exactly 180 pixels.</figcaption></figure>
+<h2 id="watch">Watch</h2>
+<p><a class="btn" href="https://www.youtube.com/watch?v=8nPkyOCkCJI" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg> Watch Episode 18 on YouTube</a> <a class="btn ghost" href="https://www.youtube.com/playlist?list=PLSZThGGbiCo0" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h.01" /> <path d="M3 18h.01" /> <path d="M3 6h.01" /> <path d="M8 12h13" /> <path d="M8 18h13" /> <path d="M8 6h13" /></svg> Full playlist</a></p><p class="muted">&ldquo;Godot 4.8 for Beginners: Dash Through the Swarm&rdquo; &middot; airs Sun Dec 6, 2026</p>
+<h2 id="get-the-project">Get the project (free)</h2>
+<p>The complete Godot project as it stands at the end of Episode 18. Open it and press Play — get cornered, press Shift, and count the amber pips while you wait for the next one.</p>
+<p><a class="btn" href="/spark-swarm/ep18.zip" download><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /> <path d="M12 15V3" /></svg> Download ep18.zip</a></p>
+<p class="muted">Code is MIT, so use it in your own games. All the game art is by Kenney — &ldquo;Platformer Pack Remastered&rdquo; (CC0); see CREDITS.md in the zip.</p>
+<h2 id="what-you-build">What you build</h2>
+<ol>
+<li>Build the piece: one new node, <code>Dash</code> (dash.gd), child of the spark, with three exported numbers — <code>dash_speed</code> 900, <code>dash_duration</code> 0.2, <code>dash_cooldown</code> 2.0. A press that counts starts both clocks at once: the dash clock and the cooldown clock, from the same press, so the two-second wait the player counts is the two seconds the code counts.</li>
+<li>Move with it: while the dash runs, its velocity <em>is</em> the movement — locked direction at dash speed, no steering, no easing, no early exit. The distance is just speed times duration: 900 &times; 0.2 = 180 pixels, the same 180 the ruler measures on screen.</li>
+<li>Protect with the state itself: the spark&rsquo;s <code>take_damage</code> asks the Dash node first — <code>is_invincible()</code> returns <code>is_dashing()</code>. There is no invincibility timer anywhere in the project, so there is nothing to mistype, retune or drift. The ghost lasts exactly as long as the dash, by construction.</li>
+<li>Show the wait on its own pips: a second Cooldown node (Episode 17&rsquo;s piece, reused) named for the dash displays the two seconds as ten amber pips — 0.2 seconds a pip — started by the HUD with the Dash node&rsquo;s own <code>dash_cooldown</code> the moment the dash starts. Meet the bug (so you recognise it forever): the first version set its invincibility clock <em>from the cooldown</em> — 2.0 instead of 0.2 — and the spark walked through the swarm untouchable for two full seconds. One timer doing two jobs is how a dodge becomes a cheat.</li>
+</ol>
+<h3>The dash (dash.gd)</h3>
+<div class="code-wrap"><pre class="code" data-lang="gdscript"><code>extends Node
+## Dash — Spark Swarm Episode 18 (&quot;Dash&quot;).
+##
+## A dodge, built out of Episode 17&#x27;s lesson. Ep17 ended on a
+## limit: one Cooldown node tracks one wait at a time, and a
+## second wait ticking beside the first needs a second node.
+## The dash IS that second wait — plus a burst of movement —
+## so it gets its own node, and its own numbers:
+##
+##   dash_speed    900 px/s   three times the spark&#x27;s run (300)
+##   dash_duration 0.2 s      the dash itself; 900 x 0.2 = 180 px
+##   dash_cooldown 2.0 s      from the PRESS, not the landing:
+##                            the dash fills the first 0.2 s and
+##                            the remaining 1.8 s are recovery —
+##                            ordinary, vulnerable running
+##
+## Scene setup (built in the episode):
+##   Spark (CharacterBody2D, spark.gd)
+##   └── Dash (Node, this script)
+## The spark asks this node three questions (see spark.gd): start
+## the dash?, are we dashing (then this node&#x27;s velocity IS the
+## movement), and are we invincible. This node never touches the
+## spark&#x27;s health, zap, or mercy window itself.
+##
+## I-FRAMES: while the dash runs, the spark cannot be hurt —
+## invincibility frames, 0.2 s of them, 12 physics frames at
+## 60 fps. They are not a timer of their own: is_invincible()
+## simply asks is_dashing(). One state, one job. That shape is
+## the fix for this episode&#x27;s bug: the first version kept ONE
+## timer for the whole dash system and read invincibility off
+## the 2.0 s cooldown, so the spark stayed untouchable for the
+## full two seconds — ten times the dash, long after it had
+## slowed back to a run (see code/test/bug_v1_dash.gd). Rule:
+## ONE TIMER, ONE JOB.
+##
+## The cooldown, on screen: Ep17&#x27;s Cooldown node displays THIS
+## node&#x27;s wait too — a second Cooldown instance started with
+## dash_cooldown (2.0 s), so its ten pips are worth 0.2 s each
+## and the player watches the dash come back. This node owns
+## the state; that node owns the display; neither copies the
+## other&#x27;s number — the display is started with this node&#x27;s
+## own dash_cooldown value, Ep17&#x27;s hand-over pattern.
+##
+## Honest limits, stated in the episode: a press that arrives
+## during the cooldown is lost — nothing is queued or buffered.
+## The direction locks at the press; there is no steering
+## mid-dash. The fence still clamps the spark (Ep1), so a dash
+## into the wall is a short dash, spent all the same. And the
+## dash deals no damage: it moves the spark and protects it;
+## the zap still does all the hitting, one zap, one hit.
+
+signal dash_started(direction: Vector2)
+## Fired exactly once, when the dash&#x27;s 0.2 s runs out.
+signal dash_finished
+## Fired exactly once, when the cooldown runs out and the next
+## dash is available.
+signal dash_available
+
+## The dash&#x27;s speed: three times the spark&#x27;s run speed (300, Ep1).
+@export var dash_speed: float = 900.0
+## How long the dash itself lasts. Also the i-frames: they are
+## the same span, by construction — invincible exactly while
+## dashing, never a frame longer.
+@export var dash_duration: float = 0.2
+## The wait from one dash press to the next available dash,
+## counted from the press: 0.2 s of dash, then 1.8 s of recovery.
+@export var dash_cooldown: float = 2.0
+
+## The locked direction of the current (or last) dash.
+var direction: Vector2 = Vector2.RIGHT
+
+var _dash_left: float = 0.0
+var _cooldown_left: float = 0.0
+var _available_shouted: bool = true
+
+
+## Ask for a dash. Returns true when the dash started, false
+## when the press was lost (already dashing, or the cooldown is
+## still running). A lost press is gone — no queue, no buffer.
+func start_dash(dir: Vector2) -&gt; bool:
+	if is_dashing() or not is_ready():
+		return false
+	direction = dir.normalized() if dir != Vector2.ZERO else Vector2.RIGHT
+	_dash_left = dash_duration
+	_cooldown_left = dash_cooldown
+	_available_shouted = false
+	dash_started.emit(direction)
+	return true
+
+
+func _process(delta: float) -&gt; void:
+	if _dash_left &gt; 0.0:
+		_dash_left = _counted_down(_dash_left, delta)
+		if _dash_left &lt;= 0.0:
+			dash_finished.emit()
+	if _cooldown_left &gt; 0.0:
+		_cooldown_left = _counted_down(_cooldown_left, delta)
+		if _cooldown_left &lt;= 0.0 and not _available_shouted:
+			_available_shouted = true
+			dash_available.emit()
+
+
+## True during the dash&#x27;s 0.2 s — the only span that moves fast.
+func is_dashing() -&gt; bool:
+	return _dash_left &gt; 0.0
+
+
+## The i-frames: invincible exactly while dashing. Not a timer,
+## not a copy of a timer — the dash state itself, asked directly.
+func is_invincible() -&gt; bool:
+	return is_dashing()
+
+
+## True when the next press will count: cooldown spent.
+func is_ready() -&gt; bool:
+	return _cooldown_left &lt;= 0.0 and not is_dashing()
+
+
+## Seconds until the next dash is available (0.0 when ready).
+## Read by the HUD&#x27;s second Cooldown display hand-over and by
+## tests; the state lives here and nowhere else.
+func cooldown_left() -&gt; float:
+	return _cooldown_left
+
+
+## Seconds of dash remaining (0.0 when not dashing).
+func dash_left() -&gt; float:
+	return _dash_left
+
+
+## The velocity the spark uses while dashing: locked direction
+## at dash speed. Zero when not dashing (the spark&#x27;s normal
+## movement takes over; see spark.gd).
+func velocity() -&gt; Vector2:
+	if not is_dashing():
+		return Vector2.ZERO
+	return direction * dash_speed
+
+
+## How far one dash travels, pure so a test (or a viewer) can
+## check it without running the game: speed x duration.
+## 900 x 0.2 = 180 px — shorter than the zap&#x27;s 230 px reach.
+static func dash_distance(speed: float, duration: float) -&gt; float:
+	return speed * duration
+
+
+## How many physics frames a span of invincibility lasts, at
+## the given frame rate: 0.2 s x 60 = 12 frames. This is where
+## the term i-frames gets its frames.
+static func invincible_frames(duration: float, fps: int = 60) -&gt; int:
+	return int(round(duration * float(fps)))
+
+
+## Count a clock down by one frame, snapping the last
+## float-residue step to zero. Subtracting the frame delta
+## from 0.2 twelve times at 60 fps leaves a residue above
+## zero (0.2 - 12/60 &gt; 0 in float), which stretched the
+## dash — and its i-frames — to a thirteenth frame in the
+## first Ep18 capture (195 px measured, not 180). With the
+## snap, 0.2 s lasts exactly 12 frames and 2.0 s exactly
+## 120, at any frame rate. (Production fix, Ep18 QA:
+## the package file itself is unchanged on disk; this
+## patch is applied here, at build time, and the shipped
+## dash.gd carries it.)
+func _counted_down(left: float, delta: float) -&gt; float:
+	var next: float = maxf(left - delta, 0.0)
+	return 0.0 if next &lt; 0.000001 else next</code></pre></div>
+<h2 id="run-it">Run it</h2>
+<ol>
+<li>Install <a href="https://godotengine.org/download/archive/4.8-beta1/" target="_blank" rel="noopener noreferrer">Godot 4.8 beta 1</a> (the standard build).</li>
+<li>Unzip <code>ep18.zip</code>.</li>
+<li>In Godot&rsquo;s Project Manager, click <strong>Import</strong> and pick <code>project.godot</code> inside the <code>spark-swarm-ep18</code> folder.</li>
+<li>Press <strong>Play</strong> (F5). Move with WASD, the arrow keys or a gamepad; zap with Space. Dash with Shift or the right shoulder button: out of the corner, through the gap, and count ten amber pips — a fifth of a second each — before the next press counts. Then run the experiment: retune <code>dash_cooldown</code> to one second. The pips reprice themselves, because they were never the dash&rsquo;s numbers to begin with.</li>
+</ol>
+<blockquote class="callout"><p><strong>Two honest limits:</strong> a press that arrives mid-dash or mid-cooldown is lost — there is no input buffer and no queue, on purpose; a buffered dash fires when the game decides, not when you do. And the cooldown counts from the press, not from the landing: the 0.2 seconds of dash are inside the 2.0 seconds of wait, so the recovery you actually sit through is 1.8. The run underneath is unchanged: ten waves, 130 crabs, one boss, and damage never moves — one zap, one hit.</p></blockquote>
+<h2 id="make-it-yours">Make it yours</h2>
+<p>Run the episode&rsquo;s experiment yourself: retune the cooldown to one second and watch the pips reprice to a tenth each. Then price a longer dash — half a second at the same speed travels 450 pixels, nearly half the arena; feel how it stops being a dodge and becomes a teleport. Then build the bug on purpose: set the ghost clock from the cooldown and walk through the swarm, untouchable and bored.</p>
+<p>Then show us. Share a clip or a screenshot of your best escape — and tell us what your dash is <em>for</em>: out, through, or back in.</p>
+<p><!-- POST-YOUR-VERSION: Discussion not created yet. When it exists, set data-discussion to its number and href to /thread.html?id=gh-NUMBER --><a class="btn" id="post-your-version" data-discussion="" href="https://github.com/vibe-garage/vibe-garage/discussions/categories/show-and-tell" target="_blank" rel="noopener noreferrer">Post your version</a></p>
+<h2 id="how-its-made">How it&rsquo;s made</h2>
+<p><strong>How this series is made:</strong> Lexi Volt&rsquo;s narration voice is AI-generated, and the scripts, the music and the project code were written with AI tools. Every project is then built, run and tested in the real Godot 4.8 beta 1 editor, and the files here match the code shown in the video. The game art is by Kenney — &ldquo;Platformer Pack Remastered&rdquo; (kenney.nl), released CC0.</p>
+<p class="doc-back"><a class="btn ghost sm" href="/spark-swarm/ep17.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> Episode 17</a> <span class="tag">Season 2 · Episode 18</span></p>
+</article></div><p class="doc doc-back"><a class="btn ghost sm" href="/spark-swarm/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> All Spark Swarm episodes</a></p><p class="sr-only" aria-live="polite" id="copy-status"></p></div></main>
+
+<footer><div class="wrap"><div class="loop"><div><h2>Stay in the loop</h2><p>Forum threads land in the Atom feed. You can also follow them in Discussions.</p></div><div class="loop-links"><a class="btn ghost sm" href="/feed.xml">Atom feed</a><a class="btn ghost sm" href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">Discussions</a></div></div><div class="cols">
+<div><a class="logo" href="/index.html"><span class="mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></svg></span>Vibe<b>Garage</b></a><p style="max-width:340px">A cozy late-night hangout for people who build with AI. Half-finished is welcome here.</p></div>
+<div><h4>Explore</h4><a href="/projects.html">Projects</a><a href="/forum.html">Forum</a><a href="/challenges.html">Challenges</a><a href="/learn.html">Learn</a><a href="/leaderboard.html">Leaderboard</a><a href="/profile.html">Builders</a></div>
+<div><h4>Share</h4><a href="/submit.html">Submit a project</a><a href="/forum.html">Start a thread</a><a href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a></div>
+<div><h4>Community</h4><a href="/guidelines.html">Community guidelines</a><a href="/guidelines.html#report">Report something</a><a href="/guidelines.html#mods">Moderation</a></div></div>
+<div class="fine"><span>© 2026 Vibe Garage · forum runs on <a href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a></span><span>Icons: <a href="https://lucide.dev" target="_blank" rel="noopener noreferrer">Lucide</a> (ISC) · Fonts: Google Fonts (OFL) · Cover art generated in-browser</span></div></div></footer>
+<script>(function(){try{if(navigator.webdriver)return;fetch("/api/hit",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({p:location.pathname,s:location.search,r:document.referrer})}).catch(function(){})}catch(e){}})()</script></body></html>

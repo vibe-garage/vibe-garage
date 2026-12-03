@@ -1,0 +1,167 @@
+<!doctype html><html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0f17">
+<script>
+(function(){try{var k="vg-theme",t=localStorage.getItem(k);if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",document.documentElement.getAttribute("data-theme")==="light"?"#f4f7fb":"#0a0f17");})();
+</script>
+<title>Spark Swarm Episode 16: Two Powers · Vibe Garage</title><meta name="description" content="Free Godot 4.8 project files for Spark Swarm Episode 16, Two Powers. The door pick no longer has to travel alone: a loadout book — one dictionary — counts every pick exactly once and never erases another, so Rapid at the door and Wide at level two live in the same run. The bug: a first book with a single slot that rebuilt the spark on every pick and quietly tidied the first power away.">
+<link rel="canonical" href="https://vibegarage.neozonesproductions.com/spark-swarm/ep16.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Vibe Garage">
+<meta property="og:title" content="Spark Swarm Episode 16: Two Powers · Vibe Garage"><meta property="og:description" content="Free Godot 4.8 project files for Spark Swarm Episode 16, Two Powers. The door pick no longer has to travel alone: a loadout book — one dictionary — counts every pick exactly once and never erases another, so Rapid at the door and Wide at level two live in the same run. The bug: a first book with a single slot that rebuilt the spark on every pick and quietly tidied the first power away.">
+<meta property="og:url" content="https://vibegarage.neozonesproductions.com/spark-swarm/ep16.html">
+<meta property="og:image" content="https://vibegarage.neozonesproductions.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Vibe Garage">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Spark Swarm Episode 16: Two Powers · Vibe Garage"><meta name="twitter:description" content="Free Godot 4.8 project files for Spark Swarm Episode 16, Two Powers. The door pick no longer has to travel alone: a loadout book — one dictionary — counts every pick exactly once and never erases another, so Rapid at the door and Wide at level two live in the same run. The bug: a first book with a single slot that rebuilt the spark on every pick and quietly tidied the first power away."><meta name="twitter:image" content="https://vibegarage.neozonesproductions.com/assets/og.png">
+<link rel="alternate" type="application/atom+xml" title="Vibe Garage" href="https://vibegarage.neozonesproductions.com/feed.xml">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/assets/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=f3e88727c7">
+<script src="/assets/config.js?v=8308d6b9ce" defer></script><script src="/assets/data.js?v=555583636d" defer></script><script src="/assets/icons.js?v=640b2ecfb3" defer></script><script src="/assets/art.js?v=73de6f5daf" defer></script><script src="/assets/native.js?v=b530204329" defer></script><script src="/assets/app.js?v=1fa4dee2ed" defer></script><script src="/assets/guide.js?v=9476f4b7f2" defer></script>
+<style>.doc a.btn{text-decoration:none}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Spark Swarm Episode 16: Two Powers","description":"Free Godot 4.8 project files for Spark Swarm Episode 16, Two Powers. The door pick no longer has to travel alone: a loadout book — one dictionary — counts every pick exactly once and never erases another, so Rapid at the door and Wide at level two live in the same run. The bug: a first book with a single slot that rebuilt the spark on every pick and quietly tidied the first power away.","url":"https://vibegarage.neozonesproductions.com/spark-swarm/ep16.html","inLanguage":"en","isPartOf":{"@type":"CreativeWorkSeries","name":"Spark Swarm","url":"https://vibegarage.neozonesproductions.com/spark-swarm/"},"datePublished":"2026-12-04","learningResourceType":"Project files","educationalLevel":"Beginner","license":"https://opensource.org/licenses/MIT"}</script>
+</head>
+<body data-page="guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="bar"><a class="logo" href="/index.html"><span class="mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></svg></span>Vibe<b>Garage</b></a>
+<nav class="main" id="site-nav"><a href="/index.html">Home</a><a href="/projects.html">Projects</a><a href="/forum.html">Forum</a><a href="/challenges.html">Challenges</a><a href="/learn.html" class="on">Learn</a><a href="/leaderboard.html">Leaderboard</a><a href="/profile.html">Builders</a><a class="btn sm nav-cta" href="/submit.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" /> <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" /> <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /></svg> Submit</a></nav>
+<div class="bar-tools"><button type="button" class="icon-btn" id="search-open" aria-label="Search" aria-keyshortcuts="/" aria-expanded="false" aria-controls="search-modal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" /></svg></button><a class="btn ghost sm" id="account-link" href="/account.html">Sign in</a><button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme"><svg class="ico theme-to-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="M4.93 4.93l1.41 1.41" /> <path d="M17.66 17.66l1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="M6.34 17.66l-1.41 1.41" /> <path d="M19.07 4.93l-1.41 1.41" /></svg><svg class="ico theme-to-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg></button><button type="button" class="burger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></svg></button></div></div></header>
+<main id="main"><div class="wrap"><div class="page-head guide-head"><div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div><a class="kicker" href="/spark-swarm/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> Spark Swarm</a><h1>Episode 16: Two Powers</h1><p class="guide-meta"><em>Spark Swarm &middot; Godot 4.8 beta 1 &middot; airs Fri Dec 4, 2026</em></p><div class="tags"><span class="tag">#godot</span><span class="tag">#gdscript</span><span class="tag">#beginner</span><span class="tag">#spark-swarm</span></div></div>
+<div class="guide-layout"><nav class="panel toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#watch">Watch</a></li><li><a href="#get-the-project">Get the project</a></li><li><a href="#what-you-build">What you build</a></li><li><a href="#run-it">Run it</a></li><li><a href="#make-it-yours">Make it yours</a></li><li><a href="#how-its-made">How it's made</a></li></ul></nav>
+<article class="doc">
+<p>Episode 15 gave you a power at the door — and a run could still only hold one at a time. Episode 16 fixes that with the smallest database in games: a book. A new node, Loadout, keeps one dictionary — a name for each power, a count beside each name — and every pick in the run gets written into it exactly once: the door pick as moment zero, a level-up pick under its level number. Rapid at the door, Wide at level two: ten zaps a second reaching 345 pixels, at the same time, with the book to prove it. The first version of the book kept a single slot and rebuilt the spark from it on every pick — and the rebuild quietly erased the first power. <strong>Every pick counts once, and no pick erases another.</strong></p>
+<figure class="diagram"><img src="/spark-swarm/img/ep16.webp" width="1280" height="720" alt="Episode 16 gameplay: the combo run in full flight — Rapid and Wide held at once, both loadout chips lit in the HUD" loading="eager"><figcaption>A frame from the finished Episode 16 build: two powers, one spark, both chips lit.</figcaption></figure>
+<h2 id="watch">Watch</h2>
+<p><a class="btn" href="https://www.youtube.com/watch?v=EP16_VIDEO_ID" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg> Watch Episode 16 on YouTube</a> <a class="btn ghost" href="https://www.youtube.com/playlist?list=PLSZThGGbiCo0" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h.01" /> <path d="M3 18h.01" /> <path d="M3 6h.01" /> <path d="M8 12h13" /> <path d="M8 18h13" /> <path d="M8 6h13" /></svg> Full playlist</a></p><p class="muted">&ldquo;Godot 4.8 for Beginners: Hold Two Powers at Once&rdquo; &middot; airs Fri Dec 4, 2026</p>
+<h2 id="get-the-project">Get the project (free)</h2>
+<p>The complete Godot project as it stands at the end of Episode 16. Open it and press Play — pick at the door, pick again at level two, and hold both.</p>
+<p><a class="btn" href="/spark-swarm/ep16.zip" download><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /> <path d="M12 15V3" /></svg> Download ep16.zip</a></p>
+<p class="muted">Code is MIT, so use it in your own games. All the game art is by Kenney — &ldquo;Platformer Pack Remastered&rdquo; (CC0); see CREDITS.md in the zip.</p>
+<h2 id="what-you-build">What you build</h2>
+<ol>
+<li>Keep the book: one new node, <code>Loadout</code> (loadout.gd), added to the arena scene and put in the group <code>"loadout"</code> so any script can find it with <code>get_first_node_in_group</code>. Inside it, the whole database: <code>counts</code>, a Dictionary holding one count per power — <code>{"rapid": 0, "wide": 0, "magnet": 0}</code> at the start of every run. A dictionary is a store that keeps one value under each name you give it; the names are the powers, the values are how many times each was picked.</li>
+<li>Count each pick once: one function does the writing, <code>record_pick(choice_id, event_id)</code> — the power&rsquo;s name, and the number of the moment it was picked. The door is moment 0; a level-up pick uses its level number. Before anything is added, a guard checks the moment: if that event number is already in the book, the pick is turned away. That guard is the whole trick — one moment can only write one line, so the same pick can never be counted twice, however it arrives. A counted pick adds one to its name and emits <code>loadout_changed</code>; the HUD&rsquo;s loadout chips listen and redraw, one chip per power you hold, with its count beside it.</li>
+<li>Wire both doors to the same book: Episode 15&rsquo;s door layer and Episode 11&rsquo;s level-up layer each apply their pick to the spark exactly as before — and then call <code>record_pick</code>. Same call, same book, two call sites. Notice what the book never does: it never writes the spark&rsquo;s numbers. The layers apply each pick once; the book only remembers. Counting is not applying.</li>
+<li>Meet the bug (so you recognise it forever): the first version of the book kept one slot — a single String, <code>current_power</code>, holding the newest power&rsquo;s name — and on every pick it rebuilt the spark from the slot: reset cooldown, range and pull to their defaults (0.20, 230, 90), then apply the one remembered power. Pick Rapid at the door and all is well: cooldown 0.10. Pick Wide at level two and the rebuild runs — range grows to 345 right on cue, and the cooldown quietly returns to 0.20. Rapid was not beaten or spent; it was tidied away. One slot can only hold one power. Not a book — a sticky note. The fix is the dictionary: a new pick lands beside the old ones, and nothing rebuilds.</li>
+</ol>
+<h3>The loadout book (loadout.gd)</h3>
+<div class="code-wrap"><pre class="code" data-lang="gdscript"><code>extends Node
+## Loadout — Spark Swarm Episode 16 (&quot;Two Powers&quot;).
+##
+## The run&#x27;s book of picks. Season 2 hands the player more than
+## one power: Ep15&#x27;s door pick before wave 1, then Ep11&#x27;s level-up
+## pick at level 2, level 3, and on. Until now nothing kept the
+## list — each pick simply multiplied one setting on the spark and
+## was forgotten, so the game itself could not say what the player
+## was holding, and the HUD had nothing honest to show.
+##
+## This node is that book, and it is deliberately boring: a
+## Dictionary that counts how many times each power was picked.
+##   counts = {&quot;rapid&quot;: 1, &quot;wide&quot;: 1, &quot;magnet&quot;: 0}
+## reads as: Rapid held once, Wide held once, Magnet not yet —
+## two different powers live at the same time (a combo), three
+## picks counted in total. Same-power stacking (Ep11&#x27;s rule) is
+## just a count above one: {&quot;rapid&quot;: 2} is Rapid stacked.
+##
+## Scene setup (built in the episode):
+##   Loadout (Node, this script, in the &quot;loadout&quot; group)
+## Both pick layers find it by its group — Ep5&#x27;s banner pattern —
+## and call record_pick at the moment a pick lands:
+##   - the door pick (Ep15&#x27;s StartChoice) passes event_id 0;
+##   - a level-up pick (Ep11&#x27;s PowerUpLayer) passes the level
+##     number (2, 3, 4, ...) — the level IS the pick moment.
+##
+## TWO RULES, both learned the hard way in this episode:
+## 1. Every pick counts ONCE. record_pick takes the pick moment&#x27;s
+##    ID, and an ID that was already counted is swallowed. A
+##    button&#x27;s pressed signal can fire twice for one click, and a
+##    queued level-up can re-deliver — the book must not care.
+## 2. No pick ever ERASES another. The book only ever adds. The
+##    spark&#x27;s settings are written once, at pick time, by the
+##    layers&#x27; _apply_power_up (Ep11&#x27;s function) and are never
+##    rebuilt from the book — a rebuild from a partial record is
+##    exactly how the first version deleted Rapid (see
+##    code/test/bug_v1_loadout.gd). The book describes the run;
+##    it does not drive it.
+##
+## The HUD listens to loadout_changed (Ep8&#x27;s signal pattern) and
+## draws one chip per held power, with its count. Honest limit,
+## stated in the episode: the book lives for the run only. Ep7&#x27;s
+## restart reloads the scene, the counts return to zero, and
+## keeping them between runs is saving — a later episode&#x27;s job.
+
+signal loadout_changed(counts: Dictionary)
+
+## The three powers, Ep11&#x27;s IDs. Anything else is not a pick.
+const POWER_IDS: Array[String] = [&quot;rapid&quot;, &quot;wide&quot;, &quot;magnet&quot;]
+
+## How many times each power has been picked this run.
+var counts: Dictionary = {&quot;rapid&quot;: 0, &quot;wide&quot;: 0, &quot;magnet&quot;: 0}
+
+## Pick moments already counted (event_id -&gt; true). The guard
+## behind rule 1: one moment, one count, however it arrives.
+var _counted_events: Dictionary = {}
+
+
+## Count one pick. Returns true when the pick was counted, false
+## when it was swallowed (an unknown power, or a pick moment that
+## was already counted — the double-count guard).
+func record_pick(choice_id: String, event_id: int) -&gt; bool:
+	if not counts.has(choice_id):
+		return false
+	if _counted_events.has(event_id):
+		return false
+	_counted_events[event_id] = true
+	counts[choice_id] = int(counts[choice_id]) + 1
+	loadout_changed.emit(counts.duplicate())
+	return true
+
+
+## How many times one power has been picked (0 if never).
+func count_of(choice_id: String) -&gt; int:
+	return int(counts.get(choice_id, 0))
+
+
+## Every pick counted, stacked repeats included.
+func total_picks() -&gt; int:
+	var total := 0
+	for id in POWER_IDS:
+		total += int(counts[id])
+	return total
+
+
+## How many DIFFERENT powers are live right now. Two is this
+## episode&#x27;s headline: door pick plus level-2 pick, side by side.
+func distinct_powers() -&gt; int:
+	var distinct := 0
+	for id in POWER_IDS:
+		if int(counts[id]) &gt; 0:
+			distinct += 1
+	return distinct
+</code></pre></div>
+<h2 id="run-it">Run it</h2>
+<ol>
+<li>Install <a href="https://godotengine.org/download/archive/4.8-beta1/" target="_blank" rel="noopener noreferrer">Godot 4.8 beta 1</a> (the standard build).</li>
+<li>Unzip <code>ep16.zip</code>.</li>
+<li>In Godot&rsquo;s Project Manager, click <strong>Import</strong> and pick <code>project.godot</code> inside the <code>spark-swarm-ep16</code> folder.</li>
+<li>Press <strong>Play</strong> (F5). Pick Rapid at the door, Wide at level two, and watch both chips light in the HUD — then check the book: one, one, zero. Move with WASD, the arrow keys or a gamepad. Zap with Space or the bottom face button. Then run the experiment: Rapid at the door and Rapid again at level two stacks the count to two and the cooldown to 0.05 — twenty zaps a second.</li>
+</ol>
+<blockquote class="callout"><p><strong>One honest limit:</strong> the book lasts for this run only. Restart, and Episode 7&rsquo;s reload empties it — zero, zero, zero, a clean page. And there are only three powers to hold: the third pick waits for level three, which costs twelve gems in total (five for level two, seven more for level three). Keeping the book between runs is saving, and saving is a later episode&rsquo;s job. The run underneath is unchanged: ten waves, 130 crabs, one boss, and damage never moves — one zap, one hit.</p></blockquote>
+<h2 id="make-it-yours">Make it yours</h2>
+<p>Run the episode&rsquo;s experiment yourself: play wave five twice — once with Rapid alone from the door, once with Rapid and Wide together — and feel where the crabs pop: the combo&rsquo;s reach starts them 115 pixels sooner. Then try to break the book: call <code>record_pick("wide", 2)</code> twice and watch the guard turn the second call away. Then build the bug on purpose: swap the dictionary for one slot and a rebuild, pick Wide at level two, and watch Rapid get tidied away.</p>
+<p>Then show us. Share a clip or a screenshot of your two-power run — and tell us which combo cleared wave five cleaner.</p>
+<p><!-- POST-YOUR-VERSION: Discussion not created yet. When it exists, set data-discussion to its number and href to /thread.html?id=gh-NUMBER --><a class="btn" id="post-your-version" data-discussion="" href="https://github.com/vibe-garage/vibe-garage/discussions/categories/show-and-tell" target="_blank" rel="noopener noreferrer">Post your version</a></p>
+<h2 id="how-its-made">How it&rsquo;s made</h2>
+<p><strong>How this series is made:</strong> Lexi Volt&rsquo;s narration voice is AI-generated, and the scripts, the music and the project code were written with AI tools. Every project is then built, run and tested in the real Godot 4.8 beta 1 editor, and the files here match the code shown in the video. The game art is by Kenney — &ldquo;Platformer Pack Remastered&rdquo; (kenney.nl), released CC0.</p>
+<p class="doc-back"><a class="btn ghost sm" href="/spark-swarm/ep15.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> Episode 15</a> <span class="tag">Season 2 · Episode 16</span></p>
+</article></div><p class="doc doc-back"><a class="btn ghost sm" href="/spark-swarm/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg> All Spark Swarm episodes</a></p><p class="sr-only" aria-live="polite" id="copy-status"></p></div></main>
+
+<footer><div class="wrap"><div class="loop"><div><h2>Stay in the loop</h2><p>Forum threads land in the Atom feed. You can also follow them in Discussions.</p></div><div class="loop-links"><a class="btn ghost sm" href="/feed.xml">Atom feed</a><a class="btn ghost sm" href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">Discussions</a></div></div><div class="cols">
+<div><a class="logo" href="/index.html"><span class="mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></svg></span>Vibe<b>Garage</b></a><p style="max-width:340px">A cozy late-night hangout for people who build with AI. Half-finished is welcome here.</p></div>
+<div><h4>Explore</h4><a href="/projects.html">Projects</a><a href="/forum.html">Forum</a><a href="/challenges.html">Challenges</a><a href="/learn.html">Learn</a><a href="/leaderboard.html">Leaderboard</a><a href="/profile.html">Builders</a></div>
+<div><h4>Share</h4><a href="/submit.html">Submit a project</a><a href="/forum.html">Start a thread</a><a href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a></div>
+<div><h4>Community</h4><a href="/guidelines.html">Community guidelines</a><a href="/guidelines.html#report">Report something</a><a href="/guidelines.html#mods">Moderation</a></div></div>
+<div class="fine"><span>© 2026 Vibe Garage · forum runs on <a href="https://github.com/vibe-garage/vibe-garage/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a></span><span>Icons: <a href="https://lucide.dev" target="_blank" rel="noopener noreferrer">Lucide</a> (ISC) · Fonts: Google Fonts (OFL) · Cover art generated in-browser</span></div></div></footer>
+<script>(function(){try{if(navigator.webdriver)return;fetch("/api/hit",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({p:location.pathname,s:location.search,r:document.referrer})}).catch(function(){})}catch(e){}})()</script></body></html>
